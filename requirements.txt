@@ -1,0 +1,15 @@
+torch
+torchvision
+numpy
+matplotlib
+pandas
+seaborn
+scikit-learn
+pillow
+pytorch-grad-cam
+tensorboard
+
+# web app
+fastapi
+uvicorn[standard]
+python-multipart

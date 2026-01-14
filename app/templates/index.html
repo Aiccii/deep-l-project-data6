@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion MNIST Classifier</title>
+    <link rel="stylesheet" href="/static/css/style.css?v=2">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Fashion MNIST Classifier</h1>
+            <p>Upload an image of clothing to classify it using our ResNet18 model</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div class="drop-zone" id="dropZone">
+                    <div class="drop-zone-content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                        <p>Drag & drop an image here</p>
+                        <p class="small">or click to select</p>
+                    </div>
+                    <input type="file" id="fileInput" accept="image/*" hidden>
+                </div>
+
+                <div class="preview-container" id="previewContainer">
+                    <h3>Uploaded Image</h3>
+                    <img id="previewImage" src="" alt="Preview">
+                </div>
+            </div>
+
+            <div class="results-section" id="resultsSection">
+                <div class="prediction-card">
+                    <h2>Prediction</h2>
+                    <div class="prediction-result">
+                        <span class="class-name" id="predictionClass">-</span>
+                        <span class="confidence" id="predictionConfidence">-</span>
+                    </div>
+                </div>
+
+                <div class="probabilities-card">
+                    <h3>Class Probabilities</h3>
+                    <div class="probabilities-list" id="probabilitiesList"></div>
+                </div>
+
+                <div class="gradcam-card" id="gradcamCard">
+                    <h3>Grad-CAM Visualization</h3>
+                    <p class="gradcam-description">Shows which regions the model focuses on</p>
+                    <img id="gradcamImage" src="" alt="Grad-CAM">
+                </div>
+            </div>
+
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Analyzing image...</p>
+            </div>
+
+            <div class="error-message" id="errorMessage"></div>
+        </main>
+
+        <footer>
+            <p>Deep Learning Project - Fashion MNIST Classification with ResNet18</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

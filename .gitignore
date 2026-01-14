@@ -1,1 +1,8 @@
 /.idea
+/data/fashionmnist/
+/saved_models/
+/app/data/
+/app/test_images/
+/app/test_images_coloured_fullsize/
+/data/
+/src_colab_version/data/
